@@ -1,0 +1,12 @@
+{
+  "video": "out/chiclete-7-anos-final.mp4",
+  "gate_passed": true,
+  "total_frames": 817,
+  "pct_static": 0.0,
+  "holds_count": 0,
+  "global_motion_contrast_pct": 28.5,
+  "sliding_windows_count": 22,
+  "failing_windows_6s_count": 0,
+  "holds": [],
+  "failing_windows_6s": []
+}
