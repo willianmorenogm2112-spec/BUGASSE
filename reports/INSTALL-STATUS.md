@@ -1,5 +1,13 @@
 # Relatório de Instalação e Ambiente — E Se Bugasse? (Fase 0)
 
+## Atualização desta execução — 2026-12-13
+
+- Branch isolada: `episode/chiclete-7-anos-20261213`, base `daf71e1`; o clone de origem não foi alterado.
+- Ferramentas usadas nesta entrega: Node/npm do projeto, FFmpeg/FFprobe 9.0 e Python 3.12 com NumPy para os gates determinísticos. Dependências locais existentes; nenhuma extensão global instalada.
+- `npm run lint`: passou. `npm test`: 17/17 passaram. `npm run build`: passou; Vite reporta aviso de `__dirname`, bundle acima de 500 kB e import dinâmico ineficaz.
+- TTS e imagens foram gerados/baixados manualmente do Google AI Studio. Chave Gemini local não foi necessária para esses downloads; cobrança e URI persistente das imagens não foram expostas pela interface.
+- Limite: aprovação artística não foi atingida; ver `RENDER-QA.md` e `NEXT-STEPS.md`.
+
 **Data de Execução:** 2026-11-03 22:00 (UTC-3)  
 **Branch de Trabalho:** `codex/qualidade-video-20261103`  
 **Base Commit:** `40db2b970e7b8666082c5a63450fd8afcf776725`  

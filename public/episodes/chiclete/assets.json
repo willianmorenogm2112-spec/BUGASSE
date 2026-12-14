@@ -1,0 +1,22 @@
+{
+  "episodeId": "chiclete-7-anos",
+  "generatedAt": "2026-12-13",
+  "voice": {
+    "file": "lua-charon-gemini-3.8-flash-tts.wav",
+    "source": "Google AI Studio",
+    "model": "gemini-3.8-flash-tts",
+    "voice": "Charon",
+    "durationSec": 27.23,
+    "sampleRateHz": 24000,
+    "channels": 1,
+    "sha256": "B071E84F4CAA2F07872D278325AFB8516FB6FEA11CA772207BBF18ACA0300C54",
+    "timestamps": "estimated; not acoustically aligned"
+  },
+  "backgrounds": [
+    {"file":"bg-kitchen.jpg","source":"Google AI Studio","model":"gemini-nano-banana-3","prompt":"Premium 2D cartoon, vertical 9:16 establishing plate of a warm Brazilian home kitchen, lived-in, polished painterly texture; clear central foreground for separately animated characters; no people, characters, faces, text or logos."},
+    {"file":"bg-calendar-hall.jpg","source":"Google AI Studio","model":"gemini-nano-banana-3","prompt":"Premium 2D cartoon, vertical 9:16 hallway in the same warm Brazilian home, different camera angle, blank wall calendar and side table; painterly texture; no people, characters, faces, legible text or logos."},
+    {"file":"bg-digestive-path.jpg","source":"Google AI Studio","model":"gemini-nano-banana-3","prompt":"Premium 2D cartoon vertical symbolic digestive journey, soft coral tube on clean cream background, non-gory, layered depth; no people, characters, faces or text."},
+    {"file":"bg-bottleneck-metaphor.jpg","source":"Google AI Studio","model":"gemini-nano-banana-3","prompt":"Premium 2D cartoon vertical studio background with transparent soft-coral tube narrowing as a blockage metaphor, clear cream backdrop; no people, characters, faces or text."}
+  ],
+  "generationNotes": "Backgrounds generated as 2K 9:16 JPG assets via the Google AI Studio site; the downloaded JPEG dimensions and hashes are tracked in the accompanying reports. Google AI Studio did not expose a stable per-image URI in the downloaded files."
+}
